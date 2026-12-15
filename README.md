@@ -1,4 +1,4 @@
-# Script Palmeiras 💚🐷
+# Script Palmeiras 💚
 
 Manda a história completa do Palmeiras, linha por linha, para aquele amigo chato no WhatsApp.
 
